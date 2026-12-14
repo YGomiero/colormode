@@ -1,10 +1,10 @@
-# Clair / sombre — 1.0.0
+# Clair / sombre — 1.0.1
 
 Extension Joomla libre, GPL-2.0-or-later, par Yann Gomiero. Le package contient le plugin système et un module de site facultatif. Aucun contenu, compte, dépendance au forum ou service externe n’est inclus.
 
 ## Installation
 
-1. Dans Système → Installation → Extensions, installer `pkg_colormode-1.0.0.zip`.
+1. Dans Système → Installation → Extensions, installer `pkg_colormode-1.0.1.zip`.
 2. Dans Système → Gestion → Plugins, activer **Système — Clair / sombre**, accès Public.
 3. Ouvrir le site public. Cassiopeia est pris en charge par défaut. Les couleurs claires d’origine sont conservées.
 
@@ -35,4 +35,4 @@ Préférence stockée uniquement dans le navigateur, par site et sous-dossier, p
 
 Prévu pour Joomla 5.4 et 6, PHP 8.1 minimum, en respectant les exigences PHP propres à Joomla. Installation et fonctionnement vérifiés sur **Joomla 6.2.2, PHP 8.3.30, Cassiopeia**. Joomla 5.4 n’a pas été testé en fonctionnement. Ce n’est pas un convertisseur universel de CSS : un template ou une extension très personnalisés peuvent nécessiter une adaptation. Pas de modification de l’administration ni des fenêtres tmpl=component.
 
-Désinstaller le package retire ses deux extensions ; la préférence locale expire suivant sa durée. Les mises à jour sont proposées par le gestionnaire natif de Joomla, à partir du flux public GitHub. Le téléchargement manuel du package reste disponible.
+Le plugin et le module peuvent être désinstallés individuellement dans **Système → Gestion → Extensions**. Sans le plugin, le module restant n’affiche rien. Désinstaller le package retire les extensions restantes. Une réinstallation ou mise à jour du package réinstalle les deux extensions. Désinstaller le plugin efface ses réglages ; une mise à jour les conserve. Après désinstallation, la préférence locale expire suivant sa durée. Les mises à jour sont proposées par le gestionnaire natif de Joomla, à partir du flux public GitHub. Le téléchargement manuel du package reste disponible.

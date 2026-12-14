@@ -1,4 +1,4 @@
-/** Color Mode 1.0.0 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
+/** Color Mode 1.0.1 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
 
 /* Small isolated control: same action, keyboard and focus behavior on every template. */
 .cm-switcher{box-sizing:border-box;position:fixed;z-index:1040;display:inline-flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 24px);background:var(--cm-surface,#fff);color:var(--cm-text,#203047);border:1px solid var(--cm-border,#ccd6e3);box-shadow:0 6px 24px #0000001a;font:600 14px/1.2 system-ui,sans-serif;isolation:isolate}

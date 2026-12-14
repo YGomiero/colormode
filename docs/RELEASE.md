@@ -1,3 +1,13 @@
+# Light / Dark 1.0.1
+
+- Fix: allow the system plugin and site module to be uninstalled individually through Joomla.
+- Removing the complete package remains available. A module left without its plugin stays inactive.
+- Clarify removal and reinstallation behavior in English and French documentation.
+
+Install **pkg_colormode-1.0.1.zip** over version 1.0.0 before trying individual removal. An upgrade preserves settings; uninstalling the plugin removes its settings. Package updates and reinstalls install both extensions again.
+
+---
+
 # Light / Dark 1.0.0
 
 ☀️ First public release of a free light/dark theme switch for Joomla, by Yann Gomiero.

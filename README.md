@@ -2,9 +2,9 @@
 
 **A comfortable light or dark appearance, with a choice that stays on your device.**
 
-[🇫🇷 Lire en français](README.fr.md) · [📦 Download](https://github.com/YGomiero/colormode/releases/tag/1.0.0) · [💬 Support](https://github.com/YGomiero/colormode/issues)
+[🇫🇷 Lire en français](README.fr.md) · [📦 Download](https://github.com/YGomiero/colormode/releases/tag/1.0.1) · [💬 Support](https://github.com/YGomiero/colormode/issues)
 
-[![Version](https://img.shields.io/badge/version-1.0.0-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.0)
+[![Version](https://img.shields.io/badge/version-1.0.1-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.1)
 [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-23835d)](LICENSE.txt)
 ![Joomla](https://img.shields.io/badge/tested-Joomla_6.2.2-485f92)
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR-7962a5)
@@ -26,12 +26,16 @@ A free Joomla system plugin and optional site module by **Yann Gomiero**. Cassio
 
 ## 🚀 Install
 
-1. Download **pkg_colormode-1.0.0.zip** from [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.0), not GitHub’s source archive.
+1. Download **pkg_colormode-1.0.1.zip** from [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.1), not GitHub’s source archive.
 2. Install it through **System → Install → Extensions**.
 3. Enable **System - Light / Dark** in Plugins, with Public access.
 4. Optionally publish a **Light / Dark** site module in a template position and assign its menu pages.
 
 In the plugin’s **Button and icons** tab, choose Automatic, Module only or Floating control only. Colors and icons are shared across modules. Your existing light template colors are preserved by default.
+
+## Uninstall
+
+In **System → Manage → Extensions**, the plugin and module can be uninstalled individually. Uninstall the **Light / Dark** package to remove both. Without the plugin, a remaining module displays no switch. Updating or reinstalling the package installs both extensions again. Uninstalling the plugin removes its settings; an ordinary upgrade preserves them.
 
 ## 📚 Documentation and compatibility
 

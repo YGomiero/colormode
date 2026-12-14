@@ -1,8 +1,8 @@
-# Light / Dark — 1.0.0
+# Light / Dark — 1.0.1
 
 GPL-2.0-or-later Joomla extension by Yann Gomiero. Includes a system plugin and optional site module. No sample content, accounts, remote services or forum dependency.
 
-Install pkg_colormode-1.0.0.zip through Joomla Extensions Installer. Enable **System — Light / Dark**, with Public access. Cassiopeia support is enabled by default; original light colors are preserved.
+Install pkg_colormode-1.0.1.zip through Joomla Extensions Installer. Enable **System — Light / Dark**, with Public access. Cassiopeia support is enabled by default; original light colors are preserved.
 
 ## Module placement
 
@@ -25,3 +25,7 @@ Preference stays in browser local storage, scoped by site and base path. No cook
 Intended for Joomla 5.4/6, PHP 8.1 minimum subject to Joomla requirements. Runtime tested on **Joomla 6.2.2 / PHP 8.3.30 / Cassiopeia** only. Highly customized templates and components may require additional styling. Administrator and tmpl=component views are excluded.
 
 Uninstall the package to remove both extensions. Existing local preferences expire normally. Updates are delivered through Joomla’s native updater using the public GitHub feed. Manual package downloads remain available.
+
+## Individual removal
+
+The plugin and module can be uninstalled independently in **System → Manage → Extensions**. A remaining module stays inactive without the plugin. Remove the package to uninstall the remaining extensions. Updating or reinstalling the package installs both extensions again. Uninstalling the plugin deletes its settings; upgrading preserves them.
