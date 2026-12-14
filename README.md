@@ -10,7 +10,7 @@
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR-7962a5)
 [![Support](https://img.shields.io/badge/support-GitHub_Issues-394558)](https://github.com/YGomiero/colormode/issues)
 
-![Light / Dark — light and dark website illustration](assets/light-dark.png)
+![Light / Dark — light and dark website illustration](assets/light-dark-banner.svg)
 
 A free Joomla system plugin and optional site module by **Yann Gomiero**. Cassiopeia support is enabled by default. No account, external runtime service or subscription is required.
 

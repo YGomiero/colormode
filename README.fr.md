@@ -10,7 +10,7 @@
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR-7962a5)
 [![Support](https://img.shields.io/badge/support-GitHub_Issues-394558)](https://github.com/YGomiero/colormode/issues)
 
-![Light / Dark — illustration du passage du clair au sombre](assets/light-dark.png)
+![Light / Dark — illustration du passage du clair au sombre](assets/light-dark-banner.svg)
 
 Un plugin système Joomla libre et gratuit, accompagné d’un module facultatif, développé par **Yann Gomiero**. Cassiopeia est pris en charge par défaut. Aucun compte, abonnement ou service externe n’est nécessaire au fonctionnement.
 
