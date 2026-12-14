@@ -1,5 +1,15 @@
 # Validation — 14 December 2026
 
+## Version 1.0.2 — Convert Forms contrast
+
+- Tested on Joomla 6.2.2, PHP 8.3.30 and Cassiopeia with Convert Forms 6.0.0-RC24 Free (an upstream prerelease).
+- Reproduced dark-mode labels and radio choices retaining #333 over a dark page background. The active ColorMode palette now supplies the form's native color variables.
+- Browser verification: labels and choices use rgb(225, 232, 244) over rgb(25, 39, 58); text fields use rgb(225, 232, 244) over rgb(17, 27, 43).
+- With the normal light palette inactive, computed label, choice and background colors match the values recorded before the fix.
+- A two-step form was completed and submitted successfully in dark mode, reaching its confirmation page. The example uses fictitious data and no email task.
+- Convert Forms and the local article, menu and submission data are not included in the ColorMode package.
+- JED Checker 3.4.0: 0 errors, 0 warnings, 13 notices (same documented baseline). All 6 portable settings checks and 32 local renderer/input checks pass, as do PHP and JavaScript syntax checks.
+
 ## Version 1.0.1 — independent plugin removal
 
 - Native Joomla upgrade from 1.0.0 to 1.0.1 completed on pc.test; an additional upgrade preserved plugin settings.

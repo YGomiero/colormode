@@ -75,8 +75,8 @@ final class Colormode extends CMSPlugin implements SubscriberInterface
         $wa = $doc->getWebAssetManager();
         // The small non-deferred boot applies the saved preference before body rendering.
         $wa->addInlineScript('window.JoomlaColorModeConfig=' . json_encode($config, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_THROW_ON_ERROR) . ';', ['name' => 'plg.colormode.config', 'position' => 'before'], [], ['plg.colormode']);
-        $wa->registerAndUseScript('plg.colormode', 'media/plg_system_colormode/js/colormode.js', ['version' => '1.0.1']);
-        $wa->registerAndUseStyle('plg.colormode', 'media/plg_system_colormode/css/colormode.css', ['version' => '1.0.1']);
+        $wa->registerAndUseScript('plg.colormode', 'media/plg_system_colormode/js/colormode.js', ['version' => '1.0.2']);
+        $wa->registerAndUseStyle('plg.colormode', 'media/plg_system_colormode/css/colormode.css', ['version' => '1.0.2']);
         $wa->addInlineStyle($this->paletteCss(), ['name' => 'plg.colormode.palette'], [], ['plg.colormode']);
     }
 

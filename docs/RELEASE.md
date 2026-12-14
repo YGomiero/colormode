@@ -1,3 +1,13 @@
+# Light / Dark 1.0.2
+
+- Fix unreadable Convert Forms labels and choices when dark mode is enabled.
+- Adapt form backgrounds, entered text, placeholders and input borders through Convert Forms color variables.
+- Preserve the original light appearance unless the optional light palette is enabled.
+
+Install **pkg_colormode-1.0.2.zip** over the previous version. The fix is automatic when the plugin palette is active. Tested locally with Cassiopeia, Joomla 6.2.2 and Convert Forms 6.0.0-RC24 Free (a prerelease).
+
+---
+
 # Light / Dark 1.0.1
 
 - Fix: allow the system plugin and site module to be uninstalled individually through Joomla.

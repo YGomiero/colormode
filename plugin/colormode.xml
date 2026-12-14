@@ -6,7 +6,7 @@
   <copyright>(C) 2026 Yann Gomiero</copyright>
   <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
   <authorUrl>https://gomiero.me</authorUrl>
-  <version>1.0.1</version>
+  <version>1.0.2</version>
   <description>PLG_SYSTEM_COLORMODE_XML_DESCRIPTION</description>
   <namespace path="src">Joomla\Plugin\System\Colormode</namespace>
   <files>

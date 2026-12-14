@@ -1,8 +1,8 @@
-# Light / Dark — 1.0.1
+# Light / Dark — 1.0.2
 
 GPL-2.0-or-later Joomla extension by Yann Gomiero. Includes a system plugin and optional site module. No sample content, accounts, remote services or forum dependency.
 
-Install pkg_colormode-1.0.1.zip through Joomla Extensions Installer. Enable **System — Light / Dark**, with Public access. Cassiopeia support is enabled by default; original light colors are preserved.
+Install pkg_colormode-1.0.2.zip through Joomla Extensions Installer. Enable **System — Light / Dark**, with Public access. Cassiopeia support is enabled by default; original light colors are preserved.
 
 ## Module placement
 
@@ -29,3 +29,7 @@ Uninstall the package to remove both extensions. Existing local preferences expi
 ## Individual removal
 
 The plugin and module can be uninstalled independently in **System → Manage → Extensions**. A remaining module stays inactive without the plugin. Remove the package to uninstall the remaining extensions. Updating or reinstalling the package installs both extensions again. Uninstalling the plugin deletes its settings; upgrading preserves them.
+
+## Convert Forms
+
+Convert Forms follows the active palette for backgrounds, labels, choices, entered text and borders. Original light styles are preserved unless the optional light palette is enabled. Tested with Convert Forms 6.0.0-RC24 Free, a prerelease, on Cassiopeia. Neither Convert Forms nor demonstration content is bundled in this package. Explicit colors on custom elements may still need adaptation.

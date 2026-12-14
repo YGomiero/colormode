@@ -1,4 +1,4 @@
-/** Color Mode 1.0.1 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
+/** Color Mode 1.0.2 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
 
 /* Small isolated control: same action, keyboard and focus behavior on every template. */
 .cm-switcher{box-sizing:border-box;position:fixed;z-index:1040;display:inline-flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 24px);background:var(--cm-surface,#fff);color:var(--cm-text,#203047);border:1px solid var(--cm-border,#ccd6e3);box-shadow:0 6px 24px #0000001a;font:600 14px/1.2 system-ui,sans-serif;isolation:isolate}
@@ -52,3 +52,22 @@ html[data-colormode-palette=on][data-colormode-filoveya=on] .filoveya-forum a{co
 html[data-colormode-palette=on] .breadcrumb-item.active,html[data-colormode-palette=on] .breadcrumb-item::before{color:var(--cm-muted)}
 
 .cm-module{display:flex;max-width:100%;padding-block:4px}.cm-align-start{justify-content:flex-start}.cm-align-center{justify-content:center}.cm-align-end{justify-content:flex-end}
+
+/* Convert Forms owns its text and field colors through per-form CSS variables.
+   Override those tokens only while our palette is active; !important is needed
+   against its generated ID/inline declarations, including multi-page overrides.
+   Keep layout, required markers, validation and button states in Convert Forms. */
+html[data-colormode-palette=on] .convertforms {
+    --text-color: var(--cm-text) !important;
+    --label-color: var(--cm-text) !important;
+    --input-color: var(--cm-text) !important;
+    --input-placeholder-color: var(--cm-muted) !important;
+    --background-color: var(--cm-surface) !important;
+    --input-background-color: var(--cm-bg) !important;
+    --input-border-color: var(--cm-border) !important;
+    --accent-color: var(--cm-accent) !important;
+    color: var(--cm-text);
+}
+html[data-colormode-palette=on] .convertforms .cf-form-wrap {
+    background-color: var(--cm-surface) !important;
+}
