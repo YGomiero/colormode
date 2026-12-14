@@ -1,3 +1,14 @@
+# Light / Dark 1.0.3
+
+- Keep entered text readable in dark mode when Convert Forms field styles override inherited colors.
+- Limit this compatibility fallback to the active plugin dark palette; light mode, template-only mode, placeholders and buttons retain their existing behavior.
+
+Install **pkg_colormode-1.0.3.zip** over the previous version. The equivalent CSS workaround was confirmed by a user with Convert Forms 5.2.7 Pro. That exact Pro version was not installed in our test environment; local regression checks use Convert Forms 6.0.0-RC24 Free.
+
+After updating, the temporary Convert Forms text-color workaround can be removed from your template's `user.css` when using the plugin palette. Clear cached assets and check the form again.
+
+---
+
 # Light / Dark 1.0.2
 
 - Fix unreadable Convert Forms labels and choices when dark mode is enabled.

@@ -1,4 +1,4 @@
-/** Color Mode 1.0.2 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
+/** Color Mode 1.0.3 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
 
 /* Small isolated control: same action, keyboard and focus behavior on every template. */
 .cm-switcher{box-sizing:border-box;position:fixed;z-index:1040;display:inline-flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 24px);background:var(--cm-surface,#fff);color:var(--cm-text,#203047);border:1px solid var(--cm-border,#ccd6e3);box-shadow:0 6px 24px #0000001a;font:600 14px/1.2 system-ui,sans-serif;isolation:isolate}
@@ -70,4 +70,12 @@ html[data-colormode-palette=on] .convertforms {
 }
 html[data-colormode-palette=on] .convertforms .cf-form-wrap {
     background-color: var(--cm-surface) !important;
+}
+
+/* Some Convert Forms 5 integrations set the entered-text color on the field
+   itself, overriding the inherited tokens above. Keep this fallback limited
+   to dark palette fields: native-template mode, light mode and buttons retain
+   their existing styling. Placeholder colors remain controlled separately. */
+html[data-colormode=dark][data-colormode-palette=on] .convertforms :is(input,textarea,select).cf-input:not([type=button]):not([type=submit]):not([type=reset]) {
+    color: var(--cm-text) !important;
 }

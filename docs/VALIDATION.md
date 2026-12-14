@@ -1,5 +1,12 @@
 # Validation — 14 December 2026
 
+## Version 1.0.3 — entered-text compatibility fallback
+
+- A forum user confirmed that the targeted dark-mode text-color workaround fixes their Convert Forms 5.2.7 Pro form. This is user-reported validation, not a local installation of that exact Pro version.
+- Browser checks on pc.test with Convert Forms 6.0.0-RC24 Free verify readable entered text in input and textarea fields (rgb(225, 232, 244) over rgb(17, 27, 43)).
+- Isolated browser fixtures with explicit field colors verify input, textarea and select overrides only with the dark plugin palette active. Submit-button colors, light-mode colors and template-only dark-mode colors remain unchanged.
+- JED Checker 3.4.0: 0 errors, 0 warnings, 13 notices (existing baseline). All 6 portable settings and 32 local renderer/input checks pass; JavaScript syntax passes.
+
 ## Version 1.0.2 — Convert Forms contrast
 
 - Tested on Joomla 6.2.2, PHP 8.3.30 and Cassiopeia with Convert Forms 6.0.0-RC24 Free (an upstream prerelease).
