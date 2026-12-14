@@ -1,0 +1,16 @@
+name: Feature request / Suggestion
+description: Suggest an improvement in English or French.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What problem would this solve? / Quel besoin ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior / Fonctionnement proposé
+    validations:
+      required: true

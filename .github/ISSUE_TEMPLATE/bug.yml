@@ -1,0 +1,29 @@
+name: Bug report / Signaler un problème
+description: Report a reproducible issue in English or French.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "English or French welcome. Do not include passwords, tokens or personal data."
+  - type: input
+    id: environment
+    attributes:
+      label: Joomla / PHP / template / Light-Dark versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps / Étapes pour reproduire
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior / Résultat attendu et observé
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or errors / Captures ou erreurs

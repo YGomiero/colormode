@@ -1,0 +1,54 @@
+/** Color Mode 1.0.0 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
+
+/* Small isolated control: same action, keyboard and focus behavior on every template. */
+.cm-switcher{box-sizing:border-box;position:fixed;z-index:1040;display:inline-flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 24px);background:var(--cm-surface,#fff);color:var(--cm-text,#203047);border:1px solid var(--cm-border,#ccd6e3);box-shadow:0 6px 24px #0000001a;font:600 14px/1.2 system-ui,sans-serif;isolation:isolate}
+.cm-switcher[hidden]{display:none!important}.cm-switcher.cm-pill{border-radius:999px}.cm-switcher.cm-rounded{border-radius:14px}.cm-switcher.cm-square{border-radius:4px}
+.cm-bottom-right{bottom:max(var(--cm-offset,20px),env(safe-area-inset-bottom));right:max(var(--cm-offset,20px),env(safe-area-inset-right))}.cm-bottom-left{bottom:max(var(--cm-offset,20px),env(safe-area-inset-bottom));left:max(var(--cm-offset,20px),env(safe-area-inset-left))}.cm-top-right{top:max(var(--cm-offset,20px),env(safe-area-inset-top));right:var(--cm-offset,20px)}.cm-top-left{top:max(var(--cm-offset,20px),env(safe-area-inset-top));left:var(--cm-offset,20px)}
+.cm-switcher.cm-inline{position:static;inset:auto;z-index:auto;box-shadow:none;flex-shrink:0}
+.cm-switcher button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:var(--cm-size,46px);min-height:var(--cm-size,46px);padding:10px;border:0;border-radius:inherit;background:transparent;color:inherit;font:inherit;cursor:pointer;box-shadow:none;transform:none;touch-action:manipulation;margin:0}
+.cm-switcher.cm-with-label .cm-toggle{padding-inline:13px 15px}.cm-switcher .cm-auto{border-radius:50%;color:var(--cm-muted,#52637a)}.cm-switcher .cm-auto[aria-pressed=true]{background:color-mix(in srgb,var(--cm-accent) 15%,transparent);color:var(--cm-accent)}
+.cm-switcher button:hover{background:color-mix(in srgb,var(--cm-accent) 12%,transparent)}.cm-switcher button:active{transform:none}.cm-switcher button:focus-visible{outline:3px solid var(--cm-accent,#285ecb);outline-offset:2px}
+.cm-icon{display:inline-flex;align-items:center;justify-content:center}.cm-switcher svg,.cm-switcher img{display:block;width:22px;height:22px;max-width:none;object-fit:contain;flex-shrink:0}
+.cm-icon-light{color:#d39a2e}.cm-icon-dark{color:var(--cm-accent,#285ecb)}html[data-colormode=dark] .cm-icon-light{color:#f3cb78}
+html[data-colormode=light] .cm-icon-light,html[data-colormode=dark] .cm-icon-dark{display:none}.cm-switcher:not(.cm-with-label) .cm-label{display:none}
+.cm-sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:no-preference){.cm-switcher button{transition:background-color .15s ease,color .15s ease}}
+@media(max-width:480px){.cm-switcher.cm-with-label .cm-toggle{padding-inline:10px}.cm-switcher{font-size:13px}}
+@media print{.cm-switcher{display:none!important}}
+
+/* Standard palette: preserve images, videos, content layout and branding. Never invert pixels. */
+html[data-colormode-palette=on]{background:var(--cm-bg);color:var(--cm-text);--body-bg:var(--cm-bg);--body-color:var(--cm-text);--link-color:var(--cm-accent);--link-color-rgb:165,196,255;--bs-body-bg:var(--cm-bg);--bs-body-color:var(--cm-text);--bs-border-color:var(--cm-border);--border-color:var(--cm-border);--bs-secondary-color:var(--cm-muted);--bs-link-color:var(--cm-accent);--bs-link-hover-color:var(--cm-text);--bs-tertiary-bg:var(--cm-surface);--bs-secondary-bg:var(--cm-surface)}
+html[data-colormode-palette=on] body{background-color:var(--cm-bg);color:var(--cm-text)}
+html[data-colormode-palette=on] :where(h1,h2,h3,h4,h5,h6,legend,label){color:inherit}
+html[data-colormode-palette=on] :where(a:not(.btn):not(.button)){color:var(--cm-accent)}
+html[data-colormode-palette=on] :where(.card,.card-header,.card-body,.card-footer,.well,.modal-content,.dropdown-menu,.list-group-item,.accordion-item,.accordion-button,.breadcrumb,pre){background-color:var(--cm-surface);color:var(--cm-text);border-color:var(--cm-border)}
+html[data-colormode-palette=on] :where(.text-muted,.form-text,small){color:var(--cm-muted)}
+html[data-colormode-palette=on] :where(input:not([type=button]):not([type=submit]):not([type=reset]):not([type=checkbox]):not([type=radio]),select,textarea,.form-control,.form-select){background-color:var(--cm-bg);color:var(--cm-text);border-color:var(--cm-border);color-scheme:inherit}
+html[data-colormode-palette=on] :where(input,textarea)::placeholder{color:var(--cm-muted);opacity:1}
+html[data-colormode-palette=on] :where(input,select,textarea):focus{outline-color:var(--cm-accent);border-color:var(--cm-accent)}
+html[data-colormode-palette=on] :where(.table,table){color:var(--cm-text);--table-color:var(--cm-text);--table-bg:var(--cm-surface);--bs-table-color:var(--cm-text);--bs-table-bg:var(--cm-surface);--bs-table-border-color:var(--cm-border)}
+html[data-colormode-palette=on] :where(.pagination .page-link){background-color:var(--cm-surface);color:var(--cm-accent);border-color:var(--cm-border)}
+html[data-colormode-palette=on] :where(.dropdown-item,.nav-link){color:var(--cm-text)}
+html[data-colormode-palette=on] :where(.dropdown-item:hover,.dropdown-item:focus){background:var(--cm-bg);color:var(--cm-accent)}
+
+/* Cassiopeia and its child templates: the adapter is enabled by default. */
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] body.site{--cassiopeia-color-primary:var(--cm-accent);--cassiopeia-color-link:var(--cm-accent);--cassiopeia-color-hover:var(--cm-text);--link-color:var(--cm-accent)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] .container-header,
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] .container-footer{background:var(--cm-surface);color:var(--cm-text);border-color:var(--cm-border)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] :is(.container-header,.container-footer) :is(a,.navbar-brand,.navbar-toggler,.mod-menu){color:var(--cm-text)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] :is(.container-topbar,.container-below-top,.sidebar-left,.sidebar-right) .card{background:var(--cm-surface);color:var(--cm-text)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] .metismenu.mod-menu .metismenu-item>ul{background:var(--cm-surface);color:var(--cm-text);border:1px solid var(--cm-border)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] .metismenu.mod-menu .metismenu-item>ul a{color:var(--cm-text)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] .mod-list li a{color:var(--cm-accent)}
+html[data-colormode-palette=on][data-colormode-cassiopeia=on] :is(.com-content-article,.com-content-category-blog,.com-users-login,.com-users-registration,.com-users-profile,.com-finder,.mod-login){color:var(--cm-text)}
+
+/* Filoveya is optional: this adapter has no component dependency. */
+html[data-colormode-palette=on][data-colormode-filoveya=on] .filoveya-forum{--filoveya-background:var(--cm-bg);--filoveya-surface:var(--cm-surface);--filoveya-text:var(--cm-text);--filoveya-border:var(--cm-border);--filoveya-accent:var(--cm-accent);color:var(--cm-text)}
+html[data-colormode-palette=on][data-colormode-filoveya=on] .filoveya-forum :is(.filoveya-thread-row,.filoveya-category-card,.filoveya-page,.filoveya-post,.filoveya-hero,.filoveya-searchbar,.filoveya-editor-toolbar,.filoveya-editor-surface,.filoveya-filter-grid){background-color:var(--cm-surface);color:var(--cm-text);border-color:var(--cm-border)}
+html[data-colormode-palette=on][data-colormode-filoveya=on] .filoveya-forum :is(button,.filoveya-button,select,input,textarea){background-color:var(--cm-bg);color:var(--cm-text);border-color:var(--cm-border)}
+html[data-colormode-palette=on][data-colormode-filoveya=on] .filoveya-forum :is(.filoveya-muted,.filoveya-thread-meta,.filoveya-thread-excerpt){color:var(--cm-muted)}
+html[data-colormode-palette=on][data-colormode-filoveya=on] .filoveya-forum a{color:var(--cm-accent)}
+
+html[data-colormode-palette=on] .breadcrumb-item.active,html[data-colormode-palette=on] .breadcrumb-item::before{color:var(--cm-muted)}
+
+.cm-module{display:flex;max-width:100%;padding-block:4px}.cm-align-start{justify-content:flex-start}.cm-align-center{justify-content:center}.cm-align-end{justify-content:flex-end}

@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<extension type="plugin" group="system" method="upgrade">
+  <name>plg_system_colormode</name>
+  <author>Yann Gomiero</author>
+  <creationDate>2026-12-14</creationDate>
+  <copyright>(C) 2026 Yann Gomiero</copyright>
+  <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+  <authorUrl>https://gomiero.me</authorUrl>
+  <version>1.0.0</version>
+  <description>PLG_SYSTEM_COLORMODE_XML_DESCRIPTION</description>
+  <namespace path="src">Joomla\Plugin\System\Colormode</namespace>
+  <files>
+    <folder plugin="colormode">services</folder>
+    <folder>src</folder>
+    <filename>LICENSE.txt</filename>
+  </files>
+  <media destination="plg_system_colormode" folder="media">
+    <folder>css</folder>
+    <folder>js</folder>
+  </media>
+  <languages>
+    <language tag="fr-FR">language/fr-FR/plg_system_colormode.ini</language>
+    <language tag="fr-FR">language/fr-FR/plg_system_colormode.sys.ini</language>
+    <language tag="en-GB">language/en-GB/plg_system_colormode.ini</language>
+    <language tag="en-GB">language/en-GB/plg_system_colormode.sys.ini</language>
+  </languages>
+  <targetplatform name="joomla" version="(5\.[4-9]|6\.)" />
+  <php_minimum>8.1.0</php_minimum>
+  <config>
+    <fields name="params">
+      <fieldset name="basic" label="PLG_SYSTEM_COLORMODE_GENERAL">
+        <field name="default_mode" type="list" label="PLG_SYSTEM_COLORMODE_DEFAULT" default="auto" description="PLG_SYSTEM_COLORMODE_DEFAULT_DESC">
+          <option value="auto">PLG_SYSTEM_COLORMODE_AUTO</option>
+          <option value="light">PLG_SYSTEM_COLORMODE_LIGHT</option>
+          <option value="dark">PLG_SYSTEM_COLORMODE_DARK</option>
+        </field>
+        <field name="remember" type="radio" label="PLG_SYSTEM_COLORMODE_REMEMBER" layout="joomla.form.field.radio.switcher" filter="integer" default="1" description="PLG_SYSTEM_COLORMODE_REMEMBER_DESC">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+        <field name="days" type="number" label="PLG_SYSTEM_COLORMODE_DAYS" min="1" max="730" filter="integer" default="180" />
+        <field name="show_auto" type="radio" label="PLG_SYSTEM_COLORMODE_SHOW_AUTO" layout="joomla.form.field.radio.switcher" filter="integer" default="1" description="PLG_SYSTEM_COLORMODE_SHOW_AUTO_DESC">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+        <field name="palette" type="list" label="PLG_SYSTEM_COLORMODE_PALETTE" default="standard" description="PLG_SYSTEM_COLORMODE_PALETTE_DESC">
+          <option value="standard">PLG_SYSTEM_COLORMODE_STANDARD</option>
+          <option value="native">PLG_SYSTEM_COLORMODE_NATIVE</option>
+        </field>
+        <field name="apply_light" type="radio" label="PLG_SYSTEM_COLORMODE_APPLY_LIGHT" layout="joomla.form.field.radio.switcher" filter="integer" default="0" description="PLG_SYSTEM_COLORMODE_APPLY_LIGHT_DESC">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+      </fieldset>
+      <fieldset name="appearance" label="PLG_SYSTEM_COLORMODE_APPEARANCE">
+        <field name="placement" type="list" label="PLG_SYSTEM_COLORMODE_PLACEMENT" default="auto" description="PLG_SYSTEM_COLORMODE_PLACEMENT_DESC">
+          <option value="auto">PLG_SYSTEM_COLORMODE_PLACE_AUTO</option>
+          <option value="module">PLG_SYSTEM_COLORMODE_PLACE_MODULE</option>
+          <option value="floating">PLG_SYSTEM_COLORMODE_PLACE_FLOAT</option>
+        </field>
+        <field name="position" type="list" label="PLG_SYSTEM_COLORMODE_POSITION" default="bottom-right">
+          <option value="bottom-right">PLG_SYSTEM_COLORMODE_BR</option>
+          <option value="bottom-left">PLG_SYSTEM_COLORMODE_BL</option>
+          <option value="top-right">PLG_SYSTEM_COLORMODE_TR</option>
+          <option value="top-left">PLG_SYSTEM_COLORMODE_TL</option>
+        </field>
+        <field name="offset" type="number" label="PLG_SYSTEM_COLORMODE_OFFSET" min="8" max="160" filter="integer" default="20" />
+        <field name="size" type="number" label="PLG_SYSTEM_COLORMODE_SIZE" min="44" max="64" filter="integer" default="46" />
+        <field name="show_label" type="radio" label="PLG_SYSTEM_COLORMODE_LABEL" layout="joomla.form.field.radio.switcher" filter="integer" default="1">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+        <field name="shape" type="list" label="PLG_SYSTEM_COLORMODE_SHAPE" default="pill">
+          <option value="pill">PLG_SYSTEM_COLORMODE_PILL</option>
+          <option value="rounded">PLG_SYSTEM_COLORMODE_ROUNDED</option>
+          <option value="square">PLG_SYSTEM_COLORMODE_SQUARE</option>
+        </field>
+        <field name="icons" type="list" label="PLG_SYSTEM_COLORMODE_ICONS" default="outline" description="PLG_SYSTEM_COLORMODE_ICON_DESC">
+          <option value="outline">PLG_SYSTEM_COLORMODE_OUTLINE</option>
+          <option value="solid">PLG_SYSTEM_COLORMODE_SOLID</option>
+          <option value="contrast">PLG_SYSTEM_COLORMODE_CONTRAST</option>
+          <option value="custom">PLG_SYSTEM_COLORMODE_CUSTOM</option>
+        </field>
+        <field name="icon_light" type="media" label="PLG_SYSTEM_COLORMODE_ICON_LIGHT" directory="images" showon="icons:custom" />
+        <field name="icon_dark" type="media" label="PLG_SYSTEM_COLORMODE_ICON_DARK" directory="images" showon="icons:custom" />
+      </fieldset>
+      <fieldset name="colors" label="PLG_SYSTEM_COLORMODE_COLORS" description="PLG_SYSTEM_COLORMODE_COLORS_DESC">
+        <field name="light_heading" type="note" label="PLG_SYSTEM_COLORMODE_LIGHT_COLORS" heading="h3" />
+        <field name="light_bg" type="color" label="PLG_SYSTEM_COLORMODE_BG" format="hex" filter="string" default="#f5f7fb" />
+        <field name="light_surface" type="color" label="PLG_SYSTEM_COLORMODE_SURFACE" format="hex" filter="string" default="#ffffff" />
+        <field name="light_text" type="color" label="PLG_SYSTEM_COLORMODE_TEXT" format="hex" filter="string" default="#203047" />
+        <field name="light_muted" type="color" label="PLG_SYSTEM_COLORMODE_MUTED" format="hex" filter="string" default="#52637a" />
+        <field name="light_border" type="color" label="PLG_SYSTEM_COLORMODE_BORDER" format="hex" filter="string" default="#ccd6e3" />
+        <field name="light_accent" type="color" label="PLG_SYSTEM_COLORMODE_ACCENT" format="hex" filter="string" default="#285ecb" />
+        <field name="dark_heading" type="note" label="PLG_SYSTEM_COLORMODE_DARK_COLORS" heading="h3" />
+        <field name="dark_bg" type="color" label="PLG_SYSTEM_COLORMODE_BG" format="hex" filter="string" default="#111b2b" />
+        <field name="dark_surface" type="color" label="PLG_SYSTEM_COLORMODE_SURFACE" format="hex" filter="string" default="#19273a" />
+        <field name="dark_text" type="color" label="PLG_SYSTEM_COLORMODE_TEXT" format="hex" filter="string" default="#e1e8f4" />
+        <field name="dark_muted" type="color" label="PLG_SYSTEM_COLORMODE_MUTED" format="hex" filter="string" default="#b9cdeb" />
+        <field name="dark_border" type="color" label="PLG_SYSTEM_COLORMODE_BORDER" format="hex" filter="string" default="#40536e" />
+        <field name="dark_accent" type="color" label="PLG_SYSTEM_COLORMODE_ACCENT" format="hex" filter="string" default="#a5c4ff" />
+      </fieldset>
+      <fieldset name="integration" label="PLG_SYSTEM_COLORMODE_INTEGRATION">
+        <field name="cassiopeia" type="radio" label="PLG_SYSTEM_COLORMODE_CASSIOPEIA" layout="joomla.form.field.radio.switcher" filter="integer" default="1" description="PLG_SYSTEM_COLORMODE_CASSIOPEIA_DESC">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+        <field name="filoveya" type="radio" label="PLG_SYSTEM_COLORMODE_FILOVEYA" layout="joomla.form.field.radio.switcher" filter="integer" default="1">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+        <field name="bridge" type="radio" label="PLG_SYSTEM_COLORMODE_BRIDGE" layout="joomla.form.field.radio.switcher" filter="integer" default="1" description="PLG_SYSTEM_COLORMODE_BRIDGE_DESC">
+          <option value="0">JNO</option>
+          <option value="1">JYES</option>
+        </field>
+        <field name="mount" type="text" label="PLG_SYSTEM_COLORMODE_MOUNT" description="PLG_SYSTEM_COLORMODE_MOUNT_DESC" />
+        <field name="surface_selectors" type="textarea" label="PLG_SYSTEM_COLORMODE_SURFACES" rows="4" description="PLG_SYSTEM_COLORMODE_SURFACES_DESC" />
+        <field name="logo_mode" type="list" label="PLG_SYSTEM_COLORMODE_LOGO_MODE" default="auto">
+          <option value="auto">PLG_SYSTEM_COLORMODE_LOGO_AUTO</option>
+          <option value="manual">PLG_SYSTEM_COLORMODE_LOGO_MANUAL</option>
+        </field>
+        <field name="logo_selector" type="text" label="PLG_SYSTEM_COLORMODE_LOGO_SELECTOR" showon="logo_mode:manual" description="PLG_SYSTEM_COLORMODE_LOGO_DESC" />
+        <field name="logo_light" type="media" label="PLG_SYSTEM_COLORMODE_LOGO_LIGHT" directory="images" />
+        <field name="logo_dark" type="media" label="PLG_SYSTEM_COLORMODE_LOGO_DARK" directory="images" />
+      </fieldset>
+    </fields>
+  </config>
+</extension>

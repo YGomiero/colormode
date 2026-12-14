@@ -1,0 +1,9 @@
+/dist/
+/tests/*
+!/tests/settings.php
+/install-pc.php
+/check-form.php
+/demo-module.php
+/inspect-pc.php
+/jed.php
+__pycache__/
