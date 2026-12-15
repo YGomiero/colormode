@@ -2,11 +2,11 @@
 <extension type="plugin" group="system" method="upgrade">
   <name>plg_system_colormode</name>
   <author>Yann Gomiero</author>
-  <creationDate>2026-12-14</creationDate>
+  <creationDate>2026-12-15</creationDate>
   <copyright>(C) 2026 Yann Gomiero</copyright>
   <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
   <authorUrl>https://gomiero.me</authorUrl>
-  <version>1.0.3</version>
+  <version>1.0.4</version>
   <description>PLG_SYSTEM_COLORMODE_XML_DESCRIPTION</description>
   <namespace path="src">Joomla\Plugin\System\Colormode</namespace>
   <files>

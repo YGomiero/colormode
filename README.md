@@ -2,9 +2,9 @@
 
 **A comfortable light or dark appearance, with a choice that stays on your device.**
 
-[🇫🇷 Lire en français](README.fr.md) · [📦 Download](https://github.com/YGomiero/colormode/releases/tag/1.0.3) · [💬 Support](https://github.com/YGomiero/colormode/issues)
+[🇫🇷 Lire en français](README.fr.md) · [📦 Download](https://github.com/YGomiero/colormode/releases/tag/1.0.4) · [💬 Support](https://github.com/YGomiero/colormode/issues)
 
-[![Version](https://img.shields.io/badge/version-1.0.3-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.3)
+[![Version](https://img.shields.io/badge/version-1.0.4-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.4)
 [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-23835d)](LICENSE.txt)
 ![Joomla](https://img.shields.io/badge/tested-Joomla_6.2.2-485f92)
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR-7962a5)
@@ -26,7 +26,7 @@ A free Joomla system plugin and optional site module by **Yann Gomiero**. Cassio
 
 ## 🚀 Install
 
-1. Download **pkg_colormode-1.0.3.zip** from [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.3), not GitHub’s source archive.
+1. Download **pkg_colormode-1.0.4.zip** from [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.4), not GitHub’s source archive.
 2. Install it through **System → Install → Extensions**.
 3. Enable **System - Light / Dark** in Plugins, with Public access.
 4. Optionally publish a **Light / Dark** site module in a template position and assign its menu pages.

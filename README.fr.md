@@ -2,9 +2,9 @@
 
 **Un affichage clair ou sombre confortable, avec un choix mémorisé sur votre appareil.**
 
-[🇬🇧 Read in English](README.md) · [📦 Télécharger](https://github.com/YGomiero/colormode/releases/tag/1.0.3) · [💬 Support](https://github.com/YGomiero/colormode/issues)
+[🇬🇧 Read in English](README.md) · [📦 Télécharger](https://github.com/YGomiero/colormode/releases/tag/1.0.4) · [💬 Support](https://github.com/YGomiero/colormode/issues)
 
-[![Version](https://img.shields.io/badge/version-1.0.3-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.3)
+[![Version](https://img.shields.io/badge/version-1.0.4-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.4)
 [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-23835d)](LICENSE.txt)
 ![Joomla](https://img.shields.io/badge/tested-Joomla_6.2.2-485f92)
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR-7962a5)
@@ -26,7 +26,7 @@ Un plugin système Joomla libre et gratuit, accompagné d’un module facultatif
 
 ## 🚀 Installation
 
-1. Télécharger **pkg_colormode-1.0.3.zip** depuis les [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.3), et non l’archive des sources GitHub.
+1. Télécharger **pkg_colormode-1.0.4.zip** depuis les [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.4), et non l’archive des sources GitHub.
 2. L’installer dans **Système → Installation → Extensions**.
 3. Activer **Système — Clair / sombre** dans les plugins, avec un accès Public.
 4. Facultativement, publier un module de site **Clair / sombre** dans une position du template et choisir ses pages.

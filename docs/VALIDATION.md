@@ -1,4 +1,13 @@
-# Validation — 14 December 2026
+# Validation — 15 December 2026
+
+## Version 1.0.4 — Joomla system alert contrast
+
+- Reproduced the reported logout message on pc.test: rgb(225, 232, 244) text over a white alert background with the dark palette active.
+- Verified native Joomla-rendered success, information, warning and error alerts on both installed Cassiopeia and Cassiopeia Extended templates.
+- Corrected dark alerts use rgb(225, 232, 244) text and close controls over rgb(25, 39, 58). Semantic colored icon strips remain intact; closing an alert removes it normally.
+- Light-mode colors match the pre-fix baseline: rgb(34, 38, 42) text over white. The rule only applies to the active plugin dark palette.
+- Native package upgrade to 1.0.4 succeeded on pc.test with no installer messages. Browser asset URLs use version 1.0.4.
+- All 6 portable settings and 32 local renderer/input checks pass. JavaScript syntax passes. JED Checker: 0 errors, 0 warnings, 13 existing notices. No JED submission.
 
 ## Version 1.0.3 — entered-text compatibility fallback
 

@@ -1,3 +1,14 @@
+# Light / Dark 1.0.4
+
+- Fix unreadable Joomla system messages in dark mode, including the logout confirmation.
+- Apply matching dark surfaces and readable text to success, information, warning and error alerts. Preserve semantic icon strips and native dismissal.
+- Keep the original light appearance and template-managed palettes unchanged.
+- Bump asset versions so browsers load the corrected stylesheet after upgrading.
+
+Install **pkg_colormode-1.0.4.zip** over the previous version, or use Joomla's native extension updater. Existing settings are preserved. Tested on Joomla 6.2.2 with Cassiopeia and Cassiopeia Extended.
+
+---
+
 # Light / Dark 1.0.3
 
 - Keep entered text readable in dark mode when Convert Forms field styles override inherited colors.

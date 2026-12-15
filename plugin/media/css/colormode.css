@@ -1,4 +1,4 @@
-/** Color Mode 1.0.3 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
+/** Color Mode 1.0.4 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
 
 /* Small isolated control: same action, keyboard and focus behavior on every template. */
 .cm-switcher{box-sizing:border-box;position:fixed;z-index:1040;display:inline-flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 24px);background:var(--cm-surface,#fff);color:var(--cm-text,#203047);border:1px solid var(--cm-border,#ccd6e3);box-shadow:0 6px 24px #0000001a;font:600 14px/1.2 system-ui,sans-serif;isolation:isolate}
@@ -32,6 +32,25 @@ html[data-colormode-palette=on] :where(.dropdown-item,.nav-link){color:var(--cm-
 html[data-colormode-palette=on] :where(.dropdown-item:hover,.dropdown-item:focus){background:var(--cm-bg);color:var(--cm-accent)}
 
 /* Cassiopeia and its child templates: the adapter is enabled by default. */
+/* Joomla system alerts have a white background of their own, independent of
+   Bootstrap's dark-mode variables. Set surface and text together; keep the
+   semantic heading/icon strip and native dismiss behavior. Scope this to our
+   active dark palette so light and template-managed themes remain untouched. */
+html[data-colormode=dark][data-colormode-palette=on] #system-message-container joomla-alert {
+    background-color: var(--cm-surface);
+    color: var(--cm-text);
+}
+html[data-colormode=dark][data-colormode-palette=on] #system-message-container joomla-alert :is(.alert-wrapper,.alert-message) {
+    color: var(--cm-text);
+}
+html[data-colormode=dark][data-colormode-palette=on] #system-message-container joomla-alert :is(.joomla-alert--close,.joomla-alert-button--close) {
+    color: var(--cm-text);
+}
+html[data-colormode=dark][data-colormode-palette=on] #system-message-container joomla-alert .alert-link {
+    color: var(--cm-accent);
+    text-decoration: underline;
+}
+
 html[data-colormode-palette=on][data-colormode-cassiopeia=on] body.site{--cassiopeia-color-primary:var(--cm-accent);--cassiopeia-color-link:var(--cm-accent);--cassiopeia-color-hover:var(--cm-text);--link-color:var(--cm-accent)}
 html[data-colormode-palette=on][data-colormode-cassiopeia=on] .container-header,
 html[data-colormode-palette=on][data-colormode-cassiopeia=on] .container-footer{background:var(--cm-surface);color:var(--cm-text);border-color:var(--cm-border)}
