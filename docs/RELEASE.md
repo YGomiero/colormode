@@ -1,3 +1,13 @@
+# ColorMode 1.0.5
+
+- Use ColorMode consistently as the installed extension name in English and French. Light / Dark remains a description of its functionality.
+- Align the package, plugin, module and documentation with the JED listing name.
+- Preserve extension identifiers, settings and the native update path; no migration is required.
+
+Install **pkg_colormode-1.0.5.zip** over the previous version, or use Joomla's native extension updater.
+
+---
+
 # Light / Dark 1.0.4
 
 - Fix unreadable Joomla system messages in dark mode, including the logout confirmation.

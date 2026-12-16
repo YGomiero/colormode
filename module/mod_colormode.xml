@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="module" client="site" method="upgrade">
-<name>mod_colormode</name><author>Yann Gomiero</author><creationDate>2026-12-15</creationDate><copyright>(C) 2026 Yann Gomiero</copyright><license>GPL-2.0-or-later</license><version>1.0.4</version><description>MOD_COLORMODE_XML_DESCRIPTION</description>
+<name>mod_colormode</name><author>Yann Gomiero</author><creationDate>2026-12-16</creationDate><copyright>(C) 2026 Yann Gomiero</copyright><license>GPL-2.0-or-later</license><version>1.0.5</version><description>MOD_COLORMODE_XML_DESCRIPTION</description>
 <files><filename module="mod_colormode">mod_colormode.php</filename><folder>tmpl</folder><filename>LICENSE.txt</filename></files>
 <languages><language tag="fr-FR">language/fr-FR/mod_colormode.ini</language><language tag="fr-FR">language/fr-FR/mod_colormode.sys.ini</language><language tag="en-GB">language/en-GB/mod_colormode.ini</language><language tag="en-GB">language/en-GB/mod_colormode.sys.ini</language></languages>
 <config><fields name="params"><fieldset name="basic"><field name="align" type="list" default="start" label="MOD_COLORMODE_ALIGN"><option value="start">MOD_COLORMODE_START</option><option value="center">MOD_COLORMODE_CENTER</option><option value="end">MOD_COLORMODE_END</option></field></fieldset><fieldset name="advanced"><field name="layout" type="modulelayout" label="JFIELD_ALT_LAYOUT_LABEL"/><field name="moduleclass_sfx" type="textarea" label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL" rows="3"/></fieldset></fields></config>

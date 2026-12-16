@@ -2,7 +2,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET,shutil,json,zipfile,hashlib
 r=Path(__file__).resolve().parent;p=r/'plugin'
 strings={
-'NAME':('Système — Clair / sombre','System - Light / Dark'),
+'NAME':('Système — ColorMode','System - ColorMode'),
 'XML_DESCRIPTION':('Bascule clair/sombre autonome, compatible Cassiopeia. Choix automatique selon l’appareil, préférence mémorisée localement, icônes et couleurs personnalisables. Aucun service externe. Activez le plugin puis ouvrez le site public.','Standalone light/dark switch with Cassiopeia support. System preference, local preference storage, configurable icons and colors. No external service. Enable the plugin, then open the frontend.'),
 'GENERAL':('Comportement','Behavior'),'APPEARANCE':('Bouton et icônes','Button and icons'),'COLORS':('Couleurs','Colors'),'INTEGRATION':('Intégration','Integration'),
 'THEME':('Apparence du site','Site appearance'),'LIGHT':('Clair','Light'),'DARK':('Sombre','Dark'),'AUTO':('Automatique','Automatic'),'TO_LIGHT':('Passer en mode clair','Switch to light mode'),'TO_DARK':('Passer en mode sombre','Switch to dark mode'),'SYSTEM_ACTION':('Suivre le thème de mon appareil','Follow my device theme'),
@@ -32,10 +32,10 @@ strings={
 'LOGO_LIGHT':('Logo en mode clair','Light-mode logo'),'LOGO_DARK':('Logo en mode sombre','Dark-mode logo')}
 prefix='PLG_SYSTEM_COLORMODE_'
 for lang,idx in [('fr-FR',0),('en-GB',1)]:
- lines=['; Color Mode 1.0.4 — GPL-2.0-or-later', 'PLG_SYSTEM_COLORMODE="'+strings['NAME'][idx]+'"']+[prefix+k+'="'+v[idx].replace('"','\\"')+'"' for k,v in strings.items()]
+ lines=['; Color Mode 1.0.5 — GPL-2.0-or-later', 'PLG_SYSTEM_COLORMODE="'+strings['NAME'][idx]+'"']+[prefix+k+'="'+v[idx].replace('"','\\"')+'"' for k,v in strings.items()]
  for suffix in ['.ini','.sys.ini']:(p/'language'/lang/('plg_system_colormode'+suffix)).write_text('\n'.join(lines)+'\n',encoding='utf-8')
 x=ET.Element('extension',{'type':'plugin','group':'system','method':'upgrade'})
-for tag,text in [('name','plg_system_colormode'),('author','Yann Gomiero'),('creationDate','2026-12-15'),('copyright','(C) 2026 Yann Gomiero'),('license','GNU General Public License version 2 or later; see LICENSE.txt'),('authorUrl','https://gomiero.me'),('version','1.0.4'),('description',prefix+'XML_DESCRIPTION')]:ET.SubElement(x,tag).text=text
+for tag,text in [('name','plg_system_colormode'),('author','Yann Gomiero'),('creationDate','2026-12-16'),('copyright','(C) 2026 Yann Gomiero'),('license','GNU General Public License version 2 or later; see LICENSE.txt'),('authorUrl','https://gomiero.me'),('version','1.0.5'),('description',prefix+'XML_DESCRIPTION')]:ET.SubElement(x,tag).text=text
 ET.SubElement(x,'namespace',{'path':'src'}).text='Joomla\\Plugin\\System\\Colormode'
 files=ET.SubElement(x,'files');ET.SubElement(files,'folder',{'plugin':'colormode'}).text='services';ET.SubElement(files,'folder').text='src';ET.SubElement(files,'filename').text='LICENSE.txt'
 media=ET.SubElement(x,'media',{'destination':'plg_system_colormode','folder':'media'})

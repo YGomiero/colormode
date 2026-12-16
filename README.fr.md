@@ -1,16 +1,16 @@
-# ☀️ Light / Dark 🌙
+# ☀️ ColorMode 🌙
 
 **Un affichage clair ou sombre confortable, avec un choix mémorisé sur votre appareil.**
 
-[🇬🇧 Read in English](README.md) · [📦 Télécharger](https://github.com/YGomiero/colormode/releases/tag/1.0.4) · [💬 Support](https://github.com/YGomiero/colormode/issues)
+[🇬🇧 Read in English](README.md) · [📦 Télécharger](https://github.com/YGomiero/colormode/releases/tag/1.0.5) · [💬 Support](https://github.com/YGomiero/colormode/issues)
 
-[![Version](https://img.shields.io/badge/version-1.0.4-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.4)
+[![Version](https://img.shields.io/badge/version-1.0.5-315fa8)](https://github.com/YGomiero/colormode/releases/tag/1.0.5)
 [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-23835d)](LICENSE.txt)
 ![Joomla](https://img.shields.io/badge/tested-Joomla_6.2.2-485f92)
 ![Languages](https://img.shields.io/badge/languages-EN_%7C_FR-7962a5)
 [![Support](https://img.shields.io/badge/support-GitHub_Issues-394558)](https://github.com/YGomiero/colormode/issues)
 
-![Light / Dark — illustration du passage du clair au sombre](assets/light-dark-banner.svg)
+![ColorMode — illustration du passage du clair au sombre](assets/light-dark-banner.svg)
 
 Un plugin système Joomla libre et gratuit, accompagné d’un module facultatif, développé par **Yann Gomiero**. Cassiopeia est pris en charge par défaut. Aucun compte, abonnement ou service externe n’est nécessaire au fonctionnement.
 
@@ -26,16 +26,16 @@ Un plugin système Joomla libre et gratuit, accompagné d’un module facultatif
 
 ## 🚀 Installation
 
-1. Télécharger **pkg_colormode-1.0.4.zip** depuis les [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.4), et non l’archive des sources GitHub.
+1. Télécharger **pkg_colormode-1.0.5.zip** depuis les [Releases](https://github.com/YGomiero/colormode/releases/tag/1.0.5), et non l’archive des sources GitHub.
 2. L’installer dans **Système → Installation → Extensions**.
-3. Activer **Système — Clair / sombre** dans les plugins, avec un accès Public.
-4. Facultativement, publier un module de site **Clair / sombre** dans une position du template et choisir ses pages.
+3. Activer **Système — ColorMode** dans les plugins, avec un accès Public.
+4. Facultativement, publier un module de site **ColorMode** dans une position du template et choisir ses pages.
 
 Dans l’onglet **Bouton et icônes** du plugin, choisir Automatique, Module uniquement ou Bouton flottant uniquement. Les couleurs et icônes sont communes aux modules. Les couleurs claires existantes du template sont conservées par défaut.
 
 ## Désinstallation
 
-Dans **Système → Gestion → Extensions**, le plugin et le module peuvent être désinstallés séparément. Désinstaller le paquet **Light / Dark** retire l’ensemble. Sans le plugin, le module restant n’affiche plus de bascule. Une mise à jour ou une réinstallation du paquet réinstalle les deux extensions. La désinstallation du plugin efface ses paramètres ; une simple mise à jour les conserve.
+Dans **Système → Gestion → Extensions**, le plugin et le module peuvent être désinstallés séparément. Désinstaller le paquet **ColorMode** retire l’ensemble. Sans le plugin, le module restant n’affiche plus de bascule. Une mise à jour ou une réinstallation du paquet réinstalle les deux extensions. La désinstallation du plugin efface ses paramètres ; une simple mise à jour les conserve.
 
 ## 📚 Documentation et compatibilité
 

@@ -1,6 +1,6 @@
 <?php
 /**
- * Light / Dark for Joomla.
+ * ColorMode for Joomla.
  *
  * @package    ColorMode
  * @copyright  Copyright (C) 2026 Yann Gomiero

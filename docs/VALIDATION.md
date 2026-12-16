@@ -1,3 +1,12 @@
+# Validation
+
+## Version 1.0.5 — ColorMode naming
+
+- Native upgrade on pc.test succeeded without installer messages.
+- 6 portable input-boundary checks and 32 local rendering/settings checks passed.
+- JavaScript syntax validated. JED Checker 3.4.0: 0 errors, 0 warnings, 13 existing notices (optional manifest metadata and language discovery in nested archives).
+- Extension identifiers and configuration keys are unchanged.
+
 # Validation — 15 December 2026
 
 ## Version 1.0.4 — Joomla system alert contrast
