@@ -1,8 +1,8 @@
-# ColorMode — 1.0.5
+# ColorMode — 1.0.6
 
 GPL-2.0-or-later Joomla extension by Yann Gomiero. Includes a system plugin and optional site module. No sample content, accounts, remote services or forum dependency.
 
-Install pkg_colormode-1.0.5.zip through Joomla Extensions Installer. Enable **System — ColorMode**, with Public access. Cassiopeia support is enabled by default; original light colors are preserved.
+Install pkg_colormode-1.0.6.zip through Joomla Extensions Installer. Enable **System — ColorMode**, with Public access. Cassiopeia support is enabled by default; original light colors are preserved.
 
 ## Module placement
 
@@ -35,3 +35,7 @@ The plugin and module can be uninstalled independently in **System → Manage �
 Convert Forms follows the active palette for backgrounds, labels, choices, entered text and borders. Original light styles are preserved unless the optional light palette is enabled. Tested with Convert Forms 6.0.0-RC24 Free, a prerelease, on Cassiopeia. Neither Convert Forms nor demonstration content is bundled in this package. Explicit colors on custom elements may still need adaptation.
 
 Version 1.0.3 also enforces entered-text contrast in dark mode when field-level colors override inherited values. This fallback requires the plugin palette; template-only mode is unchanged. The equivalent workaround was confirmed by a Convert Forms 5.2.7 Pro user.
+
+## Convert Forms submission lists
+
+In dark palette mode, submission tables keep readable text, links and alternating dark rows. Detail-table cells and borders are adapted too. Status badges and action buttons retain their own colors. Light mode and template-only palettes are unchanged.

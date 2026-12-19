@@ -1,5 +1,14 @@
 # Validation
 
+## Version 1.0.6 — Convert Forms submission tables
+
+- Reproduced on a native Convert Forms 6.0.0-RC24 Free submissions menu on pc.test, Joomla 6.2.2/Cassiopeia, using four isolated fictitious submissions. No third-party source files were changed.
+- Before: pale text rgb(225, 232, 244) over hard-coded rgb(243, 243, 243) alternating rows. After: alternating rgb(25, 39, 58) and rgb(17, 27, 43), with matching dark borders.
+- Computed light-mode cell, link and badge colors match the pre-fix baseline exactly. Status badge colors remain unchanged in dark mode.
+- Pagination opens page 2; the View action opens a native detail page whose 22 cells have matching dark backgrounds and readable text.
+- Local fixture content, forms and menu items are not included in the package. Robert’s exact remote installation was not accessed or changed.
+
+
 ## Version 1.0.5 — ColorMode naming
 
 - Native upgrade on pc.test succeeded without installer messages.

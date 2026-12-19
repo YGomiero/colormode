@@ -1,4 +1,4 @@
-/** Color Mode 1.0.5 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
+/** Color Mode 1.0.6 | (C) 2026 Yann Gomiero | GPL-2.0-or-later */
 
 /* Small isolated control: same action, keyboard and focus behavior on every template. */
 .cm-switcher{box-sizing:border-box;position:fixed;z-index:1040;display:inline-flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 24px);background:var(--cm-surface,#fff);color:var(--cm-text,#203047);border:1px solid var(--cm-border,#ccd6e3);box-shadow:0 6px 24px #0000001a;font:600 14px/1.2 system-ui,sans-serif;isolation:isolate}
@@ -97,4 +97,25 @@ html[data-colormode-palette=on] .convertforms .cf-form-wrap {
    their existing styling. Placeholder colors remain controlled separately. */
 html[data-colormode=dark][data-colormode-palette=on] .convertforms :is(input,textarea,select).cf-input:not([type=button]):not([type=submit]):not([type=reset]) {
     color: var(--cm-text) !important;
+}
+
+/* Front-end submission lists use a separate wrapper and hard-coded light
+   stripes, not the .convertforms tokens above. Pair each cell's foreground
+   with its background, including detail views, while retaining the alternating
+   rows. Do not recolor descendants: status badges and action buttons own their
+   contrast. The dark-palette guard preserves light and template-only modes. */
+html[data-colormode=dark][data-colormode-palette=on] .convertforms-submissions table {
+    background-color: var(--cm-bg);
+    color: var(--cm-text);
+}
+html[data-colormode=dark][data-colormode-palette=on] .convertforms-submissions table :is(td,th) {
+    background-color: var(--cm-bg);
+    color: var(--cm-text);
+    border-color: var(--cm-border);
+}
+html[data-colormode=dark][data-colormode-palette=on] .convertforms-submissions table thead {
+    border-color: var(--cm-border);
+}
+html[data-colormode=dark][data-colormode-palette=on] .convertforms-submissions.list table tr:nth-child(odd) td {
+    background-color: var(--cm-surface);
 }

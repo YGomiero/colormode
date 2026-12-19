@@ -1,3 +1,14 @@
+# ColorMode 1.0.6
+
+- Fix unreadable text and links in Convert Forms front-end submission lists when alternating rows retain a light background in dark mode.
+- Apply matching dark backgrounds, text and borders to list and detail table cells; preserve alternating rows, status badges and action-button colors.
+- Leave the original light appearance and template-only palettes unchanged.
+- Refresh versioned assets after upgrading.
+
+Install **pkg_colormode-1.0.6.zip** over the previous version, or use Joomla's native extension updater. Existing settings are preserved.
+
+---
+
 # ColorMode 1.0.5
 
 - Use ColorMode consistently as the installed extension name in English and French. Light / Dark remains a description of its functionality.
